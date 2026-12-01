@@ -1,0 +1,3 @@
+databaseChangeLog:
+  - include:
+      file: db/migrations/MIN-7.sql
